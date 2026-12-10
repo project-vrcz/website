@@ -1,12 +1,12 @@
 {
-  "version": "2.13.0-beta.2",
-  "notes": "### Changed\n\n- Upgrade to .NET 11. [\u0060#553\u0060](https://github.com/project-vrcz/content-publisher/pull/553) [\u0060#557\u0060](https://github.com/project-vrcz/content-publisher/pull/557)\n  - Minor performance improvement.\n  - Cleaner async stacktrace.\n\n### Changes from [2.13.0-beta.1]\n\n- I18N stop working at all. [\u0060#556\u0060](https://github.com/project-vrcz/content-publisher/pull/556)",
-  "browserUrl": "https://github.com/project-vrcz/content-publisher/releases/tag/v2.13.0-beta.2",
-  "releaseDate": "2026-11-12T07:10:15+00:00",
+  "version": "2.13.0",
+  "notes": "### Changed\n\n- Upgrade to .NET 11. [\u0060#553\u0060](https://github.com/project-vrcz/content-publisher/pull/553) [\u0060#557\u0060](https://github.com/project-vrcz/content-publisher/pull/557)\n  - Minor performance improvement.\n  - Cleaner async stacktrace.\n- Task canceled due to session invalid will no longer be mark as error. [\u0060#506\u0060](https://github.com/project-vrcz/content-publisher/pull/506)\n- Old Send desktop notification when \u0022account session expired on startup\u0022 was replaced by \u0022account session expired\u0022 [\u0060#563\u0060](https://github.com/project-vrcz/content-publisher/pull/563)\n  - Which will send desktop notification if session expired happened after app startup.\n  - Old \u0022account session expired on startup\u0022 settings will be reset to default. (default on)\n\n### Added\n\n- Show task creation time as relative time. [\u0060#551\u0060](https://github.com/project-vrcz/content-publisher/pull/551)\n\n### Fixed\n\n- In some cases, try cancel publish task may mark task as error.\n- App may try to update incorrect file variants. (e.g. \u0060imposter\u0060 or \u0060security\u0060 file) [\u0060#570\u0060](https://github.com/project-vrcz/content-publisher/pull/570)\n  - Which result in \u0022You do not own this file\u201A and cannot change it\u2024\u0022 error.\n\n### Changes from [2.13.0-beta.1]\n\n- I18N stop working at all. [\u0060#556\u0060](https://github.com/project-vrcz/content-publisher/pull/556)",
+  "browserUrl": "https://github.com/project-vrcz/content-publisher/releases/tag/v2.13.0",
+  "releaseDate": "2026-12-10T15:05:52+00:00",
   "platforms": {
     "win-x64": {
-      "url": "https://github.com/project-vrcz/content-publisher/releases/download/v2.13.0-beta.2/installer-win-x64.zip",
-      "sha256": "ca5fbfa3dee3832a0740757548cf9d8760af3fd6f0599a1e7ba15f4709420edd"
+      "url": "https://github.com/project-vrcz/content-publisher/releases/download/v2.13.0/installer-win-x64.zip",
+      "sha256": "ae91d61d0bc6101bb74d9f4aafae2a5002274b9584fc98e0b30470bd289bfda7"
     }
   }
 }
